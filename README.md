@@ -1,4 +1,4 @@
-# Rust mmp4 to ascii art startup screen
+# Rust mp4 to ascii art startup screen
 
 Simple software for turning and editing and mp4 into ascii and applying custom gfx
 
